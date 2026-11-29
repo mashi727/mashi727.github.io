@@ -19,16 +19,16 @@ Bug reports and questions are handled through GitHub Issues. Questions in Englis
 ## FAQ
 
 ### How do I find things to hide automatically?
-Open a photo and tap the detect button at the top right (a frame with text inside). The app detects faces, text and barcodes on your device. Lines that look like personal information (addresses, phone numbers, postal codes, names, email addresses and so on) start out selected; other text is shown as dashed candidates. Tap a dashed candidate to select it, and use "Exclude" to leave a selected area untouched. You can still add areas with the rectangle, lasso and brush tools after detecting.
+Open a photo and tap the "Detect" button at the top right (a magic wand). The app detects faces, text and barcodes on your device. Lines that look like personal information (addresses, phone numbers, postal codes, names, email addresses and so on) start out selected; other text is shown as dashed candidates. Tap a dashed candidate to select it, and use "Exclude" to leave a selected area untouched. You can still add areas with the rectangle, lasso and brush tools after detecting.
 
 ### Detection missed something or picked the wrong thing
-Detection is an aid. Before applying, check every area with your own eyes. Add anything missed with the rectangle, lasso or brush, and remove unwanted areas with "Exclude" or "Delete". Recognition of addresses, phone numbers and names is tuned for Japanese formats, so other formats, handwriting and small or tilted text may be missed or offered only as dashed candidates. Tapping the detect button again replaces only the previous detection results; areas you selected by hand are kept.
+Detection is an aid. Before applying, check every area with your own eyes. Add anything missed with the rectangle, lasso or brush, and remove unwanted areas with "Exclude" or "Delete". Recognition of addresses, phone numbers and names is tuned for Japanese formats, so other formats, handwriting and small or tilted text may be missed or offered only as dashed candidates. Tapping "Detect" again replaces only the previous detection results; areas you selected by hand are kept.
 
 ### I selected an area but nothing happened
 Selecting an area doesn't change the photo yet. Tap the button at the bottom ("Apply Mosaic", or the button for the effect you chose) to apply the effect to all selected areas at once.
 
 ### I want to leave part of my selection unprocessed
-Tap that area to make it the active selection (blue outline), then tap "Exclude". Excluded areas are shown with a dashed outline and are not processed. Tap "Include" to bring it back.
+Tap that area to make it the active selection (blue outline), then tap "Exclude". Excluded areas are shown with a dashed outline and are not processed. Tap a dashed area to include it again.
 
 ### Which effect should I use for addresses and phone numbers?
 We recommend "Fill". Mosaic and blur can, under some conditions, allow the original text to be guessed. Fill paints over the area with a solid color and cannot be reversed.
